@@ -1,0 +1,69 @@
+{
+  "productName": "Vesper",
+  "identifier": "studio.vesper.voice",
+  "version": "0.8.1",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Vesper",
+        "width": 1060,
+        "height": 760,
+        "minWidth": 790,
+        "minHeight": 570,
+        "center": true,
+        "focus": false,
+        "visible": false,
+        "decorations": false
+      },
+      {
+        "label": "bar",
+        "title": "Vesper · Voice",
+        "url": "index.html?bar",
+        "width": 126,
+        "height": 44,
+        "transparent": true,
+        "decorations": false,
+        "resizable": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; style-src 'self' 'unsafe-inline'",
+      "capabilities": [
+        {
+          "identifier": "desktop",
+          "windows": [
+            "main",
+            "bar"
+          ],
+          "permissions": [
+            "core:default",
+            "core:window:allow-start-dragging",
+            "core:window:allow-set-size",
+            "core:window:allow-set-position",
+            "core:window:allow-set-focus",
+            "core:window:allow-hide",
+            "core:window:allow-show",
+            "core:window:allow-toggle-maximize",
+            "core:window:allow-minimize",
+            "core:window:allow-set-theme"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icon.ico"
+    ]
+  }
+}
