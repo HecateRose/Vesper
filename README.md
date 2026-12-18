@@ -35,8 +35,8 @@ Vesper 将语音交互、文字对话、TTS、屏幕理解、授权桌面操作�
 
 ## 参与项目
 
-受个人可用额度限制，Vesper 不会快速迭代，更新会不定期进行。欢迎提交 [Issue](https://github.com/HecateRose/Vesper/issues) 反馈问题或建议，也欢迎提交 Pull Request。
+受个人可用额度限制，我不会快速迭代 Vesper，但会定期更新。欢迎提交 [Issue](https://github.com/HecateRose/Vesper/issues) 反馈问题或建议，也欢迎提交 [Pull Request](https://github.com/HecateRose/Vesper/pulls)。
 
 ## 许可证
 
-本项目采用 MIT License。第三方组件及素材遵循各自许可证。
+本项目采用 [MIT License](LICENSE)。第三方组件及素材遵循各自许可证。
